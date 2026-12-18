@@ -1,0 +1,43 @@
+/* Цвета приложения (poest/Theme.swift). */
+:root {
+  --top: #FFF7E8; --bottom: #FFE0CC; --card: #FFFFFF; --line: #F3DCCD;
+  --text: #2E1A12; --muted: #7A5B4C; --accent: #C93A0F; --button: #C93A0F;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --top: #291A14; --bottom: #140F0F; --card: #241A17; --line: #43302A;
+    --text: #FFF3E8; --muted: #CDB2A5; --accent: #FF9468; --button: #C93A0F;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--bottom); }
+body {
+  margin: 0; min-height: 100vh; color: var(--text);
+  background: linear-gradient(var(--top), var(--bottom));
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 32px 16px 48px; }
+h1, h2, header .name { font-family: ui-rounded, "SF Pro Rounded", -apple-system, "Segoe UI", Roboto, sans-serif; font-weight: 800; }
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
+header img { width: 64px; height: 64px; border-radius: 15px; }
+header .name { font-size: 28px; line-height: 1.15; }
+header .tag { color: var(--muted); font-size: 15px; }
+nav { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+nav a { padding: 8px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--text); text-decoration: none; font-size: 15px; font-weight: 600; }
+nav a[aria-current="page"] { background: var(--button); border-color: var(--button); color: #fff; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 24px 22px; margin-bottom: 16px; }
+h1 { font-size: 32px; line-height: 1.15; margin: 0 0 10px; }
+h2 { font-size: 22px; line-height: 1.25; margin: 26px 0 8px; }
+.card > h2:first-child { margin-top: 0; }
+p { margin: 0 0 12px; }
+ul { margin: 0 0 12px; padding-left: 22px; }
+li { margin-bottom: 4px; }
+.muted { color: var(--muted); font-size: 15px; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+.button { display: inline-block; margin-top: 4px; padding: 12px 20px; border-radius: 999px; background: var(--button); color: #fff; font-weight: 700; text-decoration: none; }
+details { border-top: 1px solid var(--line); padding: 12px 0; }
+details:last-of-type { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; font-weight: 600; }
+details p { margin: 8px 0 0; }
+footer { color: var(--muted); font-size: 14px; text-align: center; margin-top: 24px; }
+@media (max-width: 480px) { h1 { font-size: 28px; } .card { padding: 20px 18px; } }
